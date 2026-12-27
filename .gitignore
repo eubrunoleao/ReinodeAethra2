@@ -1,0 +1,33 @@
+# =============================================================================
+# .gitignore — Repositório 2: Reino de Aethra (arquivos complementares / assets)
+# Backup da branch: backup-completo-projeto
+# =============================================================================
+
+# Cache de importação do Godot (regenerado automaticamente)
+.godot/
+
+# Logs de execução
+*.log
+
+# Configuração local de desenvolvimento
+.opencode/
+.obsidian/
+.agents/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Este repositório contém apenas os arquivos complementares do Reino de Aethra:
+# assets/packs/ (texturas, modelos, materiais, outfits, bestiário, natureza,
+# efeitos, animais) e animations/ (bibliotecas de animação UAL1/UAL2).
+#
+# O código-fonte, cenas, shaders, scripts e documentação estão no
+# Repositório 1 (https://github.com/eubrunoleao/ReinodeAethra.git),
+# branch backup-completo-projeto.
+#
+# Para restaurar o projeto completo, baixe AMBOS os repositórios e mescle
+# o conteúdo na mesma raiz do projeto Godot (veja RESTAURACAO.md).
+# =============================================================================
